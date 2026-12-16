@@ -10,4 +10,4 @@ jobs:
       - name: Check script is working
         run: |
           chmod +x health.sh
-          ./health.sh https://thisdoesnotexist.invalid
+          ./health.sh https://google.com
